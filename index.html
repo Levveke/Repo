@@ -16,7 +16,7 @@
 </head>
 <body class="min-h-screen w-full bg-neutral-50 dark:bg-neutral-950 text-neutral-900 dark:text-neutral-100 flex flex-col justify-between overflow-x-hidden font-['Inter',sans-serif] transition-colors duration-300">
 
-    <!-- Top Navigatiebalk met merknaam en test-label -->
+    <!-- Top Navigatiebalk met merknaam -->
     <header class="w-full border-b border-neutral-200/80 dark:border-neutral-800/80 bg-white/80 dark:bg-neutral-950/80 backdrop-blur-md sticky top-0 z-30">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
             <div class="flex items-center gap-2.5">
@@ -28,9 +28,6 @@
                     </svg>
                 </div>
                 <span class="font-bold tracking-tight text-base sm:text-lg">Fidget Life Store</span>
-                <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
-                    Testpagina
-                </span>
             </div>
 
             <!-- Snelle bestelknop in de header -->
@@ -66,14 +63,22 @@
             </p>
 
             <!-- Prijs en CTA-knoppen -->
-            <div class="mt-7 sm:mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto">
+            <div class="mt-7 sm:mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto">
                 <button 
                     type="button"
                     onclick="handleTestOrder()"
-                    class="w-full sm:w-auto px-7 py-3.5 rounded-2xl text-base font-semibold bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white shadow-lg shadow-indigo-600/20 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                    class="w-full sm:w-auto px-6 py-3.5 rounded-2xl text-base font-semibold bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white shadow-lg shadow-indigo-600/20 transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
-                    <span>Nu bestellen — €12,95</span>
-                    <span class="text-indigo-200 line-through text-sm font-normal">€19,95</span>
+                    <span>1 stuk — €0,25</span>
+                </button>
+
+                <button 
+                    type="button"
+                    onclick="handleTestOrder()"
+                    class="w-full sm:w-auto px-6 py-3.5 rounded-2xl text-base font-semibold bg-emerald-600 hover:bg-emerald-700 active:scale-[0.99] text-white shadow-lg shadow-emerald-600/20 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                >
+                    <span>5 stuks — €1,00</span>
+                    <span class="bg-white/20 text-white text-xs font-bold px-2 py-0.5 rounded-full">Voordeel</span>
                 </button>
 
                 <a 
@@ -90,15 +95,11 @@
                     <svg class="w-4 h-4 text-emerald-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
                     Direct leverbaar
                 </span>
-                <span class="flex items-center gap-1.5">
-                    <svg class="w-4 h-4 text-emerald-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                    Ultra-soepele kogellagers
-                </span>
             </div>
         </section>
 
-        <!-- MIDDEN / ONDERSTE SECTIE: Productafbeelding gecentreerd onder de tekst -->
-        <section class="mt-10 sm:mt-14 w-full max-w-md sm:max-w-lg mx-auto">
+        <!-- MIDDEN / ONDERSTE SECTIE: Productafbeelding lager gecentreerd onder de tekst -->
+        <section class="mt-20 sm:mt-28 md:mt-32 w-full max-w-md sm:max-w-lg mx-auto">
             <div class="relative group rounded-3xl bg-white p-5 sm:p-8 shadow-xl shadow-neutral-900/5 dark:shadow-black/40 border border-neutral-200/80 dark:border-neutral-800 transition-transform duration-300 hover:-translate-y-1">
                 <img 
                     src="https://img.fruugo.com/product/3/57/1728893573_max.jpg" 
@@ -109,19 +110,19 @@
             </div>
         </section>
 
-        <!-- COMPACTE VOORDELEN SECTIE -->
-        <section id="voordelen" class="mt-14 sm:mt-20 w-full grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
-            <div class="p-5 rounded-2xl bg-white dark:bg-neutral-900 border border-neutral-200/80 dark:border-neutral-800 shadow-sm">
-                <h2 class="font-semibold text-base text-neutral-900 dark:text-white">Soepele Spin</h2>
-                <p class="mt-1.5 text-sm text-neutral-600 dark:text-neutral-400">Ontworpen voor een stille en langdurige rotatie zonder haperingen.</p>
+        <!-- VOORDELEN SECTIE MET VIERKANTE (1:1) KAARTEN -->
+        <section id="voordelen" class="mt-20 sm:mt-28 w-full grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6 text-left">
+            <div class="w-full max-w-[290px] sm:max-w-none mx-auto aspect-square p-6 sm:p-4 md:p-6 lg:p-7 rounded-3xl bg-white dark:bg-neutral-900 border border-neutral-200/80 dark:border-neutral-800 shadow-sm flex flex-col justify-center">
+                <h2 class="font-extrabold text-xl sm:text-base md:text-lg lg:text-xl tracking-tight text-neutral-900 dark:text-white leading-snug">Soepele Spin</h2>
+                <p class="mt-2 sm:mt-1.5 md:mt-2.5 text-sm sm:text-xs md:text-sm lg:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed">Ontworpen voor een stille en langdurige rotatie zonder haperingen.</p>
             </div>
-            <div class="p-5 rounded-2xl bg-white dark:bg-neutral-900 border border-neutral-200/80 dark:border-neutral-800 shadow-sm">
-                <h2 class="font-semibold text-base text-neutral-900 dark:text-white">Altijd Bij De Hand</h2>
-                <p class="mt-1.5 text-sm text-neutral-600 dark:text-neutral-400">Dankzij de stevige sleutelring neem je hem moeiteloos overal mee naartoe.</p>
+            <div class="w-full max-w-[290px] sm:max-w-none mx-auto aspect-square p-6 sm:p-4 md:p-6 lg:p-7 rounded-3xl bg-white dark:bg-neutral-900 border border-neutral-200/80 dark:border-neutral-800 shadow-sm flex flex-col justify-center">
+                <h2 class="font-extrabold text-xl sm:text-base md:text-lg lg:text-xl tracking-tight text-neutral-900 dark:text-white leading-snug">Altijd Bij De Hand</h2>
+                <p class="mt-2 sm:mt-1.5 md:mt-2.5 text-sm sm:text-xs md:text-sm lg:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed">Dankzij de stevige sleutelring neem je hem moeiteloos overal mee naartoe.</p>
             </div>
-            <div class="p-5 rounded-2xl bg-white dark:bg-neutral-900 border border-neutral-200/80 dark:border-neutral-800 shadow-sm">
-                <h2 class="font-semibold text-base text-neutral-900 dark:text-white">Meer Focus</h2>
-                <p class="mt-1.5 text-sm text-neutral-600 dark:text-neutral-400">Helpt tegen onrust en verbetert je concentratie tijdens studie of werk.</p>
+            <div class="w-full max-w-[290px] sm:max-w-none mx-auto aspect-square p-6 sm:p-4 md:p-6 lg:p-7 rounded-3xl bg-white dark:bg-neutral-900 border border-neutral-200/80 dark:border-neutral-800 shadow-sm flex flex-col justify-center">
+                <h2 class="font-extrabold text-xl sm:text-base md:text-lg lg:text-xl tracking-tight text-neutral-900 dark:text-white leading-snug">Meer Focus</h2>
+                <p class="mt-2 sm:mt-1.5 md:mt-2.5 text-sm sm:text-xs md:text-sm lg:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed">Helpt tegen onrust en verbetert je concentratie tijdens studie of werk.</p>
             </div>
         </section>
 
