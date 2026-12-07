@@ -1,7 +1,7 @@
-# [Productnaam]
+# [SpinKey]
 
 ## Klantwens
-[Wie is de klant en wat wil die kunnen doen?]
+[Iemand die graag met zijn handen bezig is en met zijn vinger kan friemelen]
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/Levveke/Repo/issues/9)
@@ -10,8 +10,8 @@
 - [M) Uitleg en samenwerking](https://github.com/Levveke/Repo/issues/12)
 
 ## Zo gebruik je het
-1. [Waar begin je?]
-2. [Wat doe je en wat zie je daarna?]
+1. [Maak je sleutel vast aan de spinner]
+2. [Doe de spinner om je vinger en draai je vingers in een circel]
 
 ## Code en demo
 - [Broncode](https://github.com/TEAM/REPO)
