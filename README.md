@@ -14,6 +14,6 @@
 2. [Doe de spinner om je vinger en draai je vingers in een circel]
 
 ## Code en demo
-- [Broncode](https://github.com/TEAM/REPO)
+- [Broncode](https://github.com/Levveke/Repo)
 - [Open de demo](https://JULLIE-DEMO)
 
