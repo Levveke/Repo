@@ -15,5 +15,5 @@
 
 ## Code en demo
 - [Broncode](https://github.com/Levveke/Repo)
-- [Open de demo](https://JULLIE-DEMO)
+- [Open de demo](https://levveke.github.io/Repo/)
 
