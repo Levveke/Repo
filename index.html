@@ -394,8 +394,12 @@
                         <span id="cart-total">€0,00</span>
                     </div>
                 </div>
+                <div class="space-y-2">
+                    <label for="customer-name" class="block text-xs font-medium text-zinc-400">Jouw naam of klas (voor de bestelling)</label>
+                    <input id="customer-name" type="text" placeholder="Bijv. Sam (klas 2B)" class="w-full px-3.5 py-2.5 rounded-xl bg-black border border-zinc-800 text-white text-sm placeholder:text-zinc-600 focus:outline-none focus:border-white">
+                </div>
                 <button id="checkout-btn" class="w-full py-3.5 px-6 rounded-xl bg-white hover:bg-zinc-200 disabled:opacity-50 disabled:cursor-not-allowed text-black font-bold text-base transition-all">
-                    Afrekenen
+                    Afrekenen &amp; Bestelling Opslaan
                 </button>
             </div>
         </div>
@@ -417,6 +421,9 @@
         // Productdata & Kleuren
         const UNIT_PRICE = 1.00;
         const BUNDLE_3_PRICE = 2.00;
+        const MAX_ORDER_QTY = 20;
+        // Plak hieronder jullie eigen Google Apps Script Web App URL tussen de aanhalingstekens:
+        const GOOGLE_SCRIPT_URL = 'PLAK_HIER_JULLIE_GOOGLE_APPS_SCRIPT_URL';
         const colors = [
             { id: 'rood', name: 'Rood', material: 'PETG', hex: '#dc2626', badge: 'PETG' },
             { id: 'zwart', name: 'Zwart', material: 'PETG', hex: '#18181b', badge: 'PETG' },
@@ -560,6 +567,12 @@
 
         // Winkelwagen Logica
         document.getElementById('add-to-cart-btn').addEventListener('click', () => {
+            const currentCartTotal = state.cart.reduce((sum, item) => sum + item.qty, 0);
+            if (currentCartTotal + state.quantity > MAX_ORDER_QTY) {
+                showToast(`Maximaal ${MAX_ORDER_QTY} stuks per bestelling toegestaan!`);
+                return;
+            }
+
             const key = `${state.selectedColor.id}-${state.selectedRing.name}`;
             const existing = state.cart.find(item => item.key === key);
 
@@ -652,11 +665,59 @@
         document.getElementById('close-cart-btn').addEventListener('click', () => cartDrawer.classList.add('hidden'));
         document.getElementById('cart-backdrop').addEventListener('click', () => cartDrawer.classList.add('hidden'));
 
-        checkoutBtn.addEventListener('click', () => {
-            cartDrawer.classList.add('hidden');
-            state.cart = [];
-            updateCartUI();
-            showToast('Bedankt! Je demo-bestelling is ontvangen.');
+        checkoutBtn.addEventListener('click', async () => {
+            const totalItems = state.cart.reduce((sum, item) => sum + item.qty, 0);
+            if (totalItems === 0) return;
+
+            if (totalItems > MAX_ORDER_QTY) {
+                showToast(`Fout: maximaal ${MAX_ORDER_QTY} stuks per bestelling!`);
+                return;
+            }
+
+            const customerInput = document.getElementById('customer-name');
+            const customerName = customerInput ? customerInput.value.trim() : '';
+
+            // Bundel kleuren, aantallen en totaalprijs voor Google Sheets
+            const kleurOverzicht = state.cart
+                .map(item => `${item.qty}x ${item.color.name} (${item.color.material}, ${item.ring.name})`)
+                .join(', ');
+            const subtotal = calculateBundlePrice(totalItems);
+            const shipping = totalItems >= 5 ? 0 : totalItems * 0.75;
+            const totaalPrijs = formatPrice(subtotal + shipping);
+
+            const orderPayload = {
+                klant: customerName || 'Onbekend',
+                kleur: kleurOverzicht,
+                aantal: totalItems,
+                totaalprijs: totaalPrijs
+            };
+
+            checkoutBtn.disabled = true;
+            const originalText = checkoutBtn.textContent;
+            checkoutBtn.textContent = 'Bezig met opslaan...';
+
+            try {
+                if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== 'PLAK_HIER_JULLIE_GOOGLE_APPS_SCRIPT_URL') {
+                    await fetch(GOOGLE_SCRIPT_URL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(orderPayload)
+                    });
+                }
+
+                cartDrawer.classList.add('hidden');
+                state.cart = [];
+                if (customerInput) customerInput.value = '';
+                updateCartUI();
+                showToast('Bestelling opgeslagen! Bedankt voor je bestelling.');
+            } catch (error) {
+                console.error('Fout bij versturen naar Google Sheets:', error);
+                showToast('Er ging iets mis bij het opslaan. Probeer het opnieuw.');
+            } finally {
+                checkoutBtn.textContent = originalText;
+                updateCartUI();
+            }
         });
 
         // ==========================================
