@@ -27,31 +27,31 @@
         }
     </script>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased selection:bg-cyan-500 selection:text-slate-950 overflow-x-hidden">
+<body class="bg-black text-white antialiased selection:bg-white selection:text-black overflow-x-hidden">
 
     <!-- Navigatiebalk -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-black/85 backdrop-blur-md border-b border-zinc-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <a href="#" class="flex items-center gap-2.5 group">
-                <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-500 flex items-center justify-center shadow-lg shadow-cyan-500/20 group-hover:rotate-180 transition-transform duration-700">
-                    <i data-lucide="aperture" class="w-5 h-5 text-slate-950 stroke-[2.5]"></i>
+                <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center shadow-lg shadow-white/10 group-hover:rotate-180 transition-transform duration-700">
+                    <i data-lucide="aperture" class="w-5 h-5 text-black stroke-[2.5]"></i>
                 </div>
-                <span class="font-display font-bold text-xl tracking-tight text-white">SpinKey<span class="text-cyan-400">3D</span></span>
+                <span class="font-display font-bold text-xl tracking-tight text-white">SpinKey<span class="text-zinc-400">3D</span></span>
             </a>
 
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-                <a href="#features" class="hover:text-cyan-400 transition-colors">Kenmerken</a>
-                <a href="#configurator" class="hover:text-cyan-400 transition-colors">Stel Samen</a>
-                <a href="#specs" class="hover:text-cyan-400 transition-colors">Specificaties</a>
-                <a href="#faq" class="hover:text-cyan-400 transition-colors">FAQ</a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
+                <a href="#features" class="hover:text-white transition-colors">Kenmerken</a>
+                <a href="#configurator" class="hover:text-white transition-colors">Stel Samen</a>
+                <a href="#specs" class="hover:text-white transition-colors">Specificaties</a>
+                <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
             </nav>
 
             <div class="flex items-center gap-3">
-                <button id="cart-btn" class="relative p-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-200 transition-colors" aria-label="Winkelwagen">
+                <button id="cart-btn" class="relative p-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-white transition-colors" aria-label="Winkelwagen">
                     <i data-lucide="shopping-bag" class="w-5 h-5"></i>
-                    <span id="cart-badge" class="hidden absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-cyan-500 text-slate-950 text-xs font-bold flex items-center justify-center">0</span>
+                    <span id="cart-badge" class="hidden absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-white text-black text-xs font-bold flex items-center justify-center">0</span>
                 </button>
-                <a href="#configurator" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition-all shadow-lg shadow-cyan-500/20">
+                <a href="#configurator" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-zinc-200 text-black font-semibold text-sm transition-all shadow-lg shadow-white/10">
                     Bestel Nu
                 </a>
             </div>
@@ -61,76 +61,76 @@
     <!-- Hero Sectie met Interactief 3D Model -->
     <section class="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
         <!-- Achtergrond Glow -->
-        <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-cyan-500/15 blur-[120px] rounded-full pointer-events-none"></div>
-        <div class="absolute bottom-0 right-0 w-[400px] h-[300px] bg-indigo-500/15 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-white/5 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-[400px] h-[300px] bg-zinc-400/5 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 
                 <!-- Tekstkolom -->
                 <div class="lg:col-span-6 text-center lg:text-left space-y-6">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-slate-800 text-cyan-400 text-xs font-semibold tracking-wide uppercase">
-                        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/90 border border-zinc-800 text-white text-xs font-semibold tracking-wide uppercase">
+                        <span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
                         Lokaal 3D-Geprint &bull; Duurzaam PLA+
                     </div>
 
                     <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.1]">
-                        Altijd focus aan je <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-400">sleutelbos.</span>
+                        Altijd focus aan je <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-zinc-400">sleutelbos.</span>
                     </h1>
 
-                    <p class="text-base sm:text-lg text-slate-400 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                    <p class="text-base sm:text-lg text-zinc-400 max-w-xl mx-auto lg:mx-0 leading-relaxed">
                         Maak kennis met de <strong>SpinKey 3D</strong>: een ultralichte, fluisterstille 3D-geprinte fidget spinner sleutelhanger. Ontworpen voor maximale focus tijdens het studeren, werken of onderweg.
                     </p>
 
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                        <a href="#configurator" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-cyan-400 hover:from-cyan-400 hover:to-cyan-300 text-slate-950 font-bold text-base shadow-xl shadow-cyan-500/25 transition-all flex items-center justify-center gap-2">
+                        <a href="#configurator" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white hover:bg-zinc-200 text-black font-bold text-base shadow-xl shadow-white/10 transition-all flex items-center justify-center gap-2">
                             <span>Kies Jouw Kleur — €1,00</span>
                             <i data-lucide="arrow-right" class="w-5 h-5"></i>
                         </a>
-                        <button id="hero-spin-btn" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
-                            <i data-lucide="refresh-cw" class="w-5 h-5 text-cyan-400"></i>
+                        <button id="hero-spin-btn" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
+                            <i data-lucide="refresh-cw" class="w-5 h-5 text-white"></i>
                             <span>Geef een slinger!</span>
                         </button>
                     </div>
 
                     <!-- Social Proof / Highlights -->
-                    <div class="pt-6 grid grid-cols-3 gap-4 border-t border-slate-800/80 max-w-md mx-auto lg:mx-0">
+                    <div class="pt-6 grid grid-cols-3 gap-4 border-t border-zinc-800 max-w-md mx-auto lg:mx-0">
                         <div>
-                            <p class="font-display text-xl sm:text-2xl font-bold text-white">14g</p>
-                            <p class="text-xs text-slate-400">Ultralicht gewicht</p>
+                            <p class="font-display text-xl sm:text-2xl font-bold text-white">3,2g</p>
+                            <p class="text-xs text-zinc-400">Ultralicht gewicht</p>
                         </div>
                         <div>
                             <p class="font-display text-xl sm:text-2xl font-bold text-white">1-Vinger</p>
-                            <p class="text-xs text-slate-400">Ergonomische grip</p>
+                            <p class="text-xs text-zinc-400">Ergonomische grip</p>
                         </div>
                         <div>
-                            <p class="font-display text-xl sm:text-2xl font-bold text-white">4.9 ★</p>
-                            <p class="text-xs text-slate-400">250+ tevreden fans</p>
+                            <p class="font-display text-xl sm:text-2xl font-bold text-white">5.0 ★</p>
+                            <p class="text-xs text-zinc-400">250+ tevreden fans</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- 3D Canvas Showcase -->
                 <div class="lg:col-span-6">
-                    <div class="relative rounded-3xl bg-gradient-to-b from-slate-900 to-slate-900/40 border border-slate-800 p-4 sm:p-6 shadow-2xl">
+                    <div class="relative rounded-3xl bg-gradient-to-b from-zinc-900 to-zinc-950 border border-zinc-800 p-4 sm:p-6 shadow-2xl">
                         <div class="flex items-center justify-between mb-2 px-2">
-                            <span class="text-xs font-medium text-slate-400 flex items-center gap-1.5">
-                                <i data-lucide="move-3d" class="w-4 h-4 text-cyan-400"></i>
+                            <span class="text-xs font-medium text-zinc-400 flex items-center gap-1.5">
+                                <i data-lucide="move-3d" class="w-4 h-4 text-white"></i>
                                 Sleep om te draaien &bull; Klik om te spinnen
                             </span>
-                            <span id="rpm-counter" class="text-xs font-mono bg-slate-950 border border-slate-800 px-2.5 py-1 rounded-lg text-cyan-400">
+                            <span id="rpm-counter" class="text-xs font-mono bg-black border border-zinc-800 px-2.5 py-1 rounded-lg text-white">
                                 0 RPM
                             </span>
                         </div>
                         
                         <!-- 3D Container -->
-                        <div id="canvas-container" class="w-full h-[320px] sm:h-[400px] rounded-2xl bg-slate-950/60 overflow-hidden cursor-grab active:cursor-grabbing relative">
+                        <div id="canvas-container" class="w-full h-[320px] sm:h-[400px] rounded-2xl bg-black/80 border border-zinc-900 overflow-hidden cursor-grab active:cursor-grabbing relative">
                             <!-- Three.js Canvas wordt hier ingeladen -->
                         </div>
 
                         <!-- Snelle kleur-stippen onder het 3D model -->
                         <div class="mt-4 flex flex-wrap items-center justify-between gap-3 px-2">
-                            <span class="text-xs text-slate-400">Snelle kleurweergave:</span>
+                            <span class="text-xs text-zinc-400">Snelle kleurweergave:</span>
                             <div class="flex items-center gap-2" id="quick-color-dots">
                                 <!-- Gevuld via JS -->
                             </div>
@@ -143,43 +143,43 @@
     </section>
 
     <!-- Kenmerken Sectie -->
-    <section id="features" class="py-16 md:py-24 bg-slate-900/40 border-y border-slate-800/60">
+    <section id="features" class="py-16 md:py-24 bg-zinc-950 border-y border-zinc-800/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
                 <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-4">Waarom iedereen er één aan zijn sleutels wil</h2>
-                <p class="text-slate-400 text-sm sm:text-base">Geen goedkoop plastic speelgoed, maar een doordacht 3D-ontwerp met hoogwaardige onderdelen.</p>
+                <p class="text-zinc-400 text-sm sm:text-base">Geen goedkoop plastic speelgoed, maar een doordacht 3D-ontwerp met hoogwaardige onderdelen.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
                 <!-- Kaart 1 -->
-                <div class="p-6 sm:p-8 rounded-3xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-colors">
-                    <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 mb-6">
+                <div class="p-6 sm:p-8 rounded-3xl bg-zinc-900/90 border border-zinc-800 hover:border-white/50 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-white mb-6">
                         <i data-lucide="key-round" class="w-6 h-6"></i>
                     </div>
                     <h3 class="font-display text-xl font-bold text-white mb-2">Geïntegreerde Sleutelring</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
+                    <p class="text-zinc-400 text-sm leading-relaxed">
                         Dankzij het slimme oogje aan de buitenzijde klik je hem direct aan je sleutelbos, rugzak of etui. Je raakt hem nooit meer kwijt.
                     </p>
                 </div>
 
                 <!-- Kaart 2 -->
-                <div class="p-6 sm:p-8 rounded-3xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-colors">
-                    <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-6">
+                <div class="p-6 sm:p-8 rounded-3xl bg-zinc-900/90 border border-zinc-800 hover:border-white/50 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-white mb-6">
                         <i data-lucide="layers" class="w-6 h-6"></i>
                     </div>
                     <h3 class="font-display text-xl font-bold text-white mb-2">3D-Geprint met Precisie</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
+                    <p class="text-zinc-400 text-sm leading-relaxed">
                         Laag voor laag geprint met sterk, biologisch afbreekbaar PLA+ filament. De subtiele 3D-printtextuur geeft extra grip tijdens het draaien.
                     </p>
                 </div>
 
                 <!-- Kaart 3 -->
-                <div class="p-6 sm:p-8 rounded-3xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-colors">
-                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-6">
+                <div class="p-6 sm:p-8 rounded-3xl bg-zinc-900/90 border border-zinc-800 hover:border-white/50 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-white mb-6">
                         <i data-lucide="fingerprint" class="w-6 h-6"></i>
                     </div>
                     <h3 class="font-display text-xl font-bold text-white mb-2">Ergonomische Finger-Ring</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
+                    <p class="text-zinc-400 text-sm leading-relaxed">
                         Steek je wijsvinger door de grote centrale ring met comfortabele ribbels en slinger de gebogen arm moeiteloos rond — helemaal zonder losse onderdelen.
                     </p>
                 </div>
@@ -190,36 +190,36 @@
     <!-- Product Configurator & Bestel Sectie -->
     <section id="configurator" class="py-16 md:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="rounded-3xl bg-slate-900 border border-slate-800 p-6 sm:p-10 lg:p-12 shadow-2xl">
+            <div class="rounded-3xl bg-zinc-900 border border-zinc-800 p-6 sm:p-10 lg:p-12 shadow-2xl">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                     
                     <!-- Linkerkant: Visuele Kleurkaart & Info -->
                     <div class="lg:col-span-5 space-y-6">
-                        <div class="inline-block px-3 py-1 rounded-lg bg-cyan-500/10 text-cyan-400 text-xs font-semibold">
+                        <div class="inline-block px-3 py-1 rounded-lg bg-white/10 text-white border border-white/20 text-xs font-semibold">
                             Stel jouw SpinKey samen
                         </div>
                         <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">Kies je favoriete filament</h2>
-                        <p class="text-slate-400 text-sm leading-relaxed">
-                            Elke SpinKey 3D wordt op bestelling geprint en netjes afgewerkt. <strong>€1,00 per stuk</strong> of profiteer van onze bundeldeal: <strong>3 voor €2,00</strong> (ook te mixen qua kleuren)!
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Elke SpinKey 3D wordt op bestelling geprint en netjes afgewerkt. <strong class="text-white">€1,00 per stuk</strong> of profiteer van onze bundeldeal: <strong class="text-white">3 voor €2,00</strong> (ook te mixen qua kleuren)!
                         </p>
 
                         <!-- Geselecteerde configuratie samenvatting -->
-                        <div class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-3">
+                        <div class="p-5 rounded-2xl bg-black border border-zinc-800 space-y-3">
                             <div class="flex justify-between text-sm">
-                                <span class="text-slate-400">Gekozen kleur:</span>
+                                <span class="text-zinc-400">Gekozen kleur:</span>
                                 <span id="selected-color-name" class="font-semibold text-white">Rood</span>
                             </div>
                             <div class="flex justify-between text-sm">
-                                <span class="text-slate-400">Materiaal:</span>
-                                <span id="selected-material-name" class="font-semibold text-cyan-400">PETG</span>
+                                <span class="text-zinc-400">Materiaal:</span>
+                                <span id="selected-material-name" class="font-semibold text-white">PETG</span>
                             </div>
                             <div class="flex justify-between text-sm">
-                                <span class="text-slate-400">Ring & Lager:</span>
+                                <span class="text-zinc-400">Ring & Lager:</span>
                                 <span id="selected-ring-name" class="font-semibold text-white">Zilver RVS</span>
                             </div>
                             <div class="flex justify-between text-sm">
-                                <span class="text-slate-400">Levertijd:</span>
-                                <span class="text-emerald-400 font-medium">1 - 2 werkdagen</span>
+                                <span class="text-zinc-400">Levertijd:</span>
+                                <span class="text-white font-medium">1 - 2 werkdagen</span>
                             </div>
                         </div>
                     </div>
@@ -228,7 +228,7 @@
                     <div class="lg:col-span-7 space-y-6">
                         <!-- Stap 1: Kleur -->
                         <div>
-                            <label class="block text-sm font-semibold text-slate-300 mb-3">1. Kies Body Kleur (PLA / PETG)</label>
+                            <label class="block text-sm font-semibold text-zinc-300 mb-3">1. Kies Body Kleur (PLA / PETG)</label>
                             <div id="color-options-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
                                 <!-- Gevuld via JavaScript -->
                             </div>
@@ -236,34 +236,34 @@
 
                         <!-- Stap 2: Sleutelring afwerking -->
                         <div>
-                            <label class="block text-sm font-semibold text-slate-300 mb-3">2. Kies Sleutelring & Dopjes</label>
+                            <label class="block text-sm font-semibold text-zinc-300 mb-3">2. Kies Sleutelring & Dopjes</label>
                             <div class="grid grid-cols-2 gap-3">
-                                <button type="button" data-ring="Zilver RVS" data-ring-hex="#cbd5e1" class="ring-option-btn active p-3.5 rounded-xl border-2 border-cyan-500 bg-slate-950 text-left transition-all flex items-center gap-3">
-                                    <span class="w-5 h-5 rounded-full bg-slate-300 border border-slate-500 shrink-0"></span>
+                                <button type="button" data-ring="Zilver RVS" data-ring-hex="#cbd5e1" class="ring-option-btn active p-3.5 rounded-xl border-2 border-white bg-black text-left transition-all flex items-center gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-zinc-300 border border-zinc-500 shrink-0"></span>
                                     <div>
                                         <p class="text-sm font-semibold text-white">Zilver RVS</p>
-                                        <p class="text-xs text-slate-400">Klassieke look</p>
+                                        <p class="text-xs text-zinc-400">Klassieke look</p>
                                     </div>
                                 </button>
-                                <button type="button" data-ring="Mat Zwart" data-ring-hex="#334155" class="ring-option-btn p-3.5 rounded-xl border-2 border-slate-800 bg-slate-950 hover:border-slate-700 text-left transition-all flex items-center gap-3">
-                                    <span class="w-5 h-5 rounded-full bg-slate-800 border border-slate-600 shrink-0"></span>
+                                <button type="button" data-ring="Mat Zwart" data-ring-hex="#334155" class="ring-option-btn p-3.5 rounded-xl border-2 border-zinc-800 bg-black hover:border-zinc-700 text-left transition-all flex items-center gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-zinc-800 border border-zinc-600 shrink-0"></span>
                                     <div>
                                         <p class="text-sm font-semibold text-white">Stealth Zwart</p>
-                                        <p class="text-xs text-slate-400">Strak & donker</p>
+                                        <p class="text-xs text-zinc-400">Strak & donker</p>
                                     </div>
                                 </button>
                             </div>
                         </div>
 
                         <!-- Stap 3: Aantal & Toevoegen -->
-                        <div class="pt-4 border-t border-slate-800 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
-                            <div class="flex items-center justify-between sm:justify-start gap-4 bg-slate-950 border border-slate-800 rounded-xl p-1.5">
-                                <button id="qty-minus" type="button" class="w-10 h-10 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold flex items-center justify-center transition-colors">-</button>
+                        <div class="pt-4 border-t border-zinc-800 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+                            <div class="flex items-center justify-between sm:justify-start gap-4 bg-black border border-zinc-800 rounded-xl p-1.5">
+                                <button id="qty-minus" type="button" class="w-10 h-10 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-white font-bold flex items-center justify-center transition-colors">-</button>
                                 <span id="qty-display" class="w-8 text-center font-bold text-white">1</span>
-                                <button id="qty-plus" type="button" class="w-10 h-10 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold flex items-center justify-center transition-colors">+</button>
+                                <button id="qty-plus" type="button" class="w-10 h-10 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-white font-bold flex items-center justify-center transition-colors">+</button>
                             </div>
 
-                            <button id="add-to-cart-btn" type="button" class="flex-1 py-4 px-6 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-base shadow-lg shadow-cyan-500/20 transition-all flex items-center justify-center gap-2">
+                            <button id="add-to-cart-btn" type="button" class="flex-1 py-4 px-6 rounded-xl bg-white hover:bg-zinc-200 text-black font-bold text-base shadow-lg shadow-white/10 transition-all flex items-center justify-center gap-2">
                                 <i data-lucide="shopping-cart" class="w-5 h-5"></i>
                                 <span>In Winkelwagen — <span id="dynamic-price">€1,00</span></span>
                             </button>
@@ -276,32 +276,32 @@
     </section>
 
     <!-- Specificaties & FAQ -->
-    <section id="specs" class="py-16 border-t border-slate-800/60 bg-slate-900/20">
+    <section id="specs" class="py-16 border-t border-zinc-800/80 bg-zinc-950">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
                 
                 <!-- Technische Specs -->
                 <div>
                     <h3 class="font-display text-2xl font-bold text-white mb-6">Technische Specificaties</h3>
-                    <div class="rounded-2xl bg-slate-900 border border-slate-800 divide-y divide-slate-800 text-sm">
+                    <div class="rounded-2xl bg-zinc-900 border border-zinc-800 divide-y divide-zinc-800 text-sm">
                         <div class="p-4 flex justify-between">
-                            <span class="text-slate-400">Afmetingen</span>
+                            <span class="text-zinc-400">Afmetingen</span>
                             <span class="font-medium text-white">68 mm × 38 mm × 8 mm</span>
                         </div>
                         <div class="p-4 flex justify-between">
-                            <span class="text-slate-400">Gewicht</span>
-                            <span class="font-medium text-white">14 gram (incl. sleutelring)</span>
+                            <span class="text-zinc-400">Gewicht</span>
+                            <span class="font-medium text-white">3,2 gram</span>
                         </div>
                         <div class="p-4 flex justify-between">
-                            <span class="text-slate-400">Materiaal</span>
+                            <span class="text-zinc-400">Materiaal</span>
                             <span class="font-medium text-white">PLA & PETG (Zwart & Rood)</span>
                         </div>
                         <div class="p-4 flex justify-between">
-                            <span class="text-slate-400">Ontwerp</span>
+                            <span class="text-zinc-400">Ontwerp</span>
                             <span class="font-medium text-white">1-delig Print-in-Place met ribbelgrip</span>
                         </div>
                         <div class="p-4 flex justify-between">
-                            <span class="text-slate-400">Productie</span>
+                            <span class="text-zinc-400">Productie</span>
                             <span class="font-medium text-white">3D-geprint in Nederland</span>
                         </div>
                     </div>
@@ -311,32 +311,32 @@
                 <div id="faq">
                     <h3 class="font-display text-2xl font-bold text-white mb-6">Veelgestelde Vragen</h3>
                     <div class="space-y-3">
-                        <details class="group rounded-2xl bg-slate-900 border border-slate-800 p-4 open:border-cyan-500/40">
+                        <details class="group rounded-2xl bg-zinc-900 border border-zinc-800 p-4 open:border-white/50">
                             <summary class="flex items-center justify-between font-semibold text-white cursor-pointer list-none">
                                 <span>Wat is het verschil tussen jullie PLA en PETG kleuren?</span>
-                                <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform"></i>
+                                <i data-lucide="chevron-down" class="w-5 h-5 text-zinc-400 group-open:rotate-180 transition-transform"></i>
                             </summary>
-                            <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+                            <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
                                 Onze PLA-kleuren (Bruin, Zilver, Wit, Glow in the Dark en Grijs) hebben een strakke afwerking. Zwart en Rood printen wij in extra slagvast en hittebestendig PETG — ideaal voor intensief dagelijks gebruik!
                             </p>
                         </details>
 
-                        <details class="group rounded-2xl bg-slate-900 border border-slate-800 p-4 open:border-cyan-500/40">
+                        <details class="group rounded-2xl bg-zinc-900 border border-zinc-800 p-4 open:border-white/50">
                             <summary class="flex items-center justify-between font-semibold text-white cursor-pointer list-none">
                                 <span>Kan ik ook mijn eigen naam of logo laten meedrukken?</span>
-                                <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform"></i>
+                                <i data-lucide="chevron-down" class="w-5 h-5 text-zinc-400 group-open:rotate-180 transition-transform"></i>
                             </summary>
-                            <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+                            <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
                                 Voor grotere aantallen (bijvoorbeeld voor een klas, sportteam of bedrijf) kunnen we een custom tekst in het 3D-model verwerken. Neem hiervoor contact met ons op!
                             </p>
                         </details>
 
-                        <details class="group rounded-2xl bg-slate-900 border border-slate-800 p-4 open:border-cyan-500/40">
+                        <details class="group rounded-2xl bg-zinc-900 border border-zinc-800 p-4 open:border-white/50">
                             <summary class="flex items-center justify-between font-semibold text-white cursor-pointer list-none">
                                 <span>Hoe snel wordt mijn bestelling verzonden?</span>
-                                <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform"></i>
+                                <i data-lucide="chevron-down" class="w-5 h-5 text-zinc-400 group-open:rotate-180 transition-transform"></i>
                             </summary>
-                            <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+                            <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
                                 Omdat we alles zelf 3D-printen, gaat de printer direct voor je aan de slag. Binnen 1 tot 2 werkdagen past het pakketje gewoon door de brievenbus!
                             </p>
                         </details>
@@ -348,13 +348,13 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-10 border-t border-slate-800/80 text-center sm:text-left">
+    <footer class="py-10 border-t border-zinc-800 text-center sm:text-left">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div class="flex items-center gap-2">
-                <span class="font-display font-bold text-lg text-white">SpinKey<span class="text-cyan-400">3D</span></span>
-                <span class="text-slate-500 text-sm">&copy; 2026 — Met liefde 3D-geprint.</span>
+                <span class="font-display font-bold text-lg text-white">SpinKey<span class="text-zinc-400">3D</span></span>
+                <span class="text-zinc-500 text-sm">&copy; 2026 — Met liefde 3D-geprint.</span>
             </div>
-            <div class="flex items-center gap-6 text-sm text-slate-400">
+            <div class="flex items-center gap-6 text-sm text-zinc-400">
                 <a href="#configurator" class="hover:text-white transition-colors">Bestellen</a>
                 <a href="#specs" class="hover:text-white transition-colors">Specificaties</a>
                 <a href="#faq" class="hover:text-white transition-colors">Contact & FAQ</a>
@@ -365,16 +365,16 @@
     <!-- Slide-over Winkelwagen Drawer -->
     <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
         <!-- Backdrop -->
-        <div id="cart-backdrop" class="absolute inset-0 bg-slate-950/75 backdrop-blur-sm transition-opacity"></div>
+        <div id="cart-backdrop" class="absolute inset-0 bg-black/80 backdrop-blur-sm transition-opacity"></div>
         
         <!-- Panel -->
-        <div class="absolute top-0 right-0 bottom-0 w-full max-w-md bg-slate-900 border-l border-slate-800 shadow-2xl flex flex-col">
-            <div class="p-6 border-b border-slate-800 flex items-center justify-between">
+        <div class="absolute top-0 right-0 bottom-0 w-full max-w-md bg-zinc-900 border-l border-zinc-800 shadow-2xl flex flex-col">
+            <div class="p-6 border-b border-zinc-800 flex items-center justify-between">
                 <h3 class="font-display text-xl font-bold text-white flex items-center gap-2">
-                    <i data-lucide="shopping-bag" class="w-5 h-5 text-cyan-400"></i>
+                    <i data-lucide="shopping-bag" class="w-5 h-5 text-white"></i>
                     Jouw Winkelwagen
                 </h3>
-                <button id="close-cart-btn" class="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300">
+                <button id="close-cart-btn" class="p-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-300">
                     <i data-lucide="x" class="w-5 h-5"></i>
                 </button>
             </div>
@@ -383,18 +383,18 @@
                 <!-- Winkelwagen items komen hier -->
             </div>
 
-            <div class="p-6 border-t border-slate-800 bg-slate-950/60 space-y-4">
+            <div class="p-6 border-t border-zinc-800 bg-black/60 space-y-4">
                 <div class="space-y-1.5 text-sm">
-                    <div class="flex justify-between text-slate-400">
-                        <span>Verzendkosten (Brievenbuspakje)</span>
-                        <span id="cart-shipping">€2,95</span>
+                    <div class="flex justify-between text-zinc-400">
+                        <span>Verzendkosten (€0,75 p/s &bull; gratis vanaf 5)</span>
+                        <span id="cart-shipping">€0,75</span>
                     </div>
-                    <div class="flex justify-between text-base font-bold text-white pt-2 border-t border-slate-800">
+                    <div class="flex justify-between text-base font-bold text-white pt-2 border-t border-zinc-800">
                         <span>Totaalbedrag</span>
                         <span id="cart-total">€0,00</span>
                     </div>
                 </div>
-                <button id="checkout-btn" class="w-full py-3.5 px-6 rounded-xl bg-cyan-500 hover:bg-cyan-400 disabled:opacity-50 disabled:cursor-not-allowed text-slate-950 font-bold text-base transition-all">
+                <button id="checkout-btn" class="w-full py-3.5 px-6 rounded-xl bg-white hover:bg-zinc-200 disabled:opacity-50 disabled:cursor-not-allowed text-black font-bold text-base transition-all">
                     Afrekenen
                 </button>
             </div>
@@ -403,8 +403,8 @@
 
     <!-- Custom Toast / Berichtgeving (vervangt alert) -->
     <div id="toast-notification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
-        <div class="px-5 py-3 rounded-2xl bg-slate-800 border border-cyan-500/40 text-white text-sm font-medium shadow-2xl flex items-center gap-2.5">
-            <i data-lucide="check-circle-2" class="w-5 h-5 text-cyan-400 shrink-0"></i>
+        <div class="px-5 py-3 rounded-2xl bg-zinc-900 border border-white/30 text-white text-sm font-medium shadow-2xl flex items-center gap-2.5">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-white shrink-0"></i>
             <span id="toast-message">Toegevoegd aan winkelwagen!</span>
         </div>
     </div>
@@ -472,15 +472,15 @@
 
             colors.forEach(color => {
                 const isSelected = state.selectedColor.id === color.id;
-                const badgeColor = color.material === 'PETG' ? 'text-amber-400' : 'text-cyan-400';
+                const badgeColor = color.material === 'PETG' ? 'text-white' : 'text-zinc-400';
                 
                 // Configurator knop
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = `p-3.5 rounded-xl border-2 text-left transition-all flex items-center gap-3 relative ${
                     isSelected 
-                    ? 'border-cyan-500 bg-slate-950 shadow-md shadow-cyan-500/10' 
-                    : 'border-slate-800 bg-slate-950/60 hover:border-slate-700'
+                    ? 'border-white bg-black shadow-md shadow-white/10' 
+                    : 'border-zinc-800 bg-black/60 hover:border-zinc-700'
                 }`;
                 btn.innerHTML = `
                     <span class="w-6 h-6 rounded-full shrink-0 border border-white/20 shadow-inner" style="background-color: ${color.hex}"></span>
@@ -496,7 +496,7 @@
                 const dot = document.createElement('button');
                 dot.type = 'button';
                 dot.title = `${color.name} (${color.material})`;
-                dot.className = `w-6 h-6 rounded-full transition-transform ${isSelected ? 'scale-125 ring-2 ring-cyan-400 ring-offset-2 ring-offset-slate-900' : 'opacity-75 hover:opacity-100'}`;
+                dot.className = `w-6 h-6 rounded-full transition-transform ${isSelected ? 'scale-125 ring-2 ring-white ring-offset-2 ring-offset-black' : 'opacity-75 hover:opacity-100'}`;
                 dot.style.backgroundColor = color.hex;
                 dot.addEventListener('click', () => selectColor(color));
                 quickColorDots.appendChild(dot);
@@ -515,11 +515,11 @@
         document.querySelectorAll('.ring-option-btn').forEach(btn => {
             btn.addEventListener('click', () => {
                 document.querySelectorAll('.ring-option-btn').forEach(b => {
-                    b.classList.remove('border-cyan-500');
-                    b.classList.add('border-slate-800');
+                    b.classList.remove('border-white');
+                    b.classList.add('border-zinc-800');
                 });
-                btn.classList.remove('border-slate-800');
-                btn.classList.add('border-cyan-500');
+                btn.classList.remove('border-zinc-800');
+                btn.classList.add('border-white');
 
                 state.selectedRing = {
                     name: btn.dataset.ring,
@@ -593,8 +593,8 @@
 
             if (state.cart.length === 0) {
                 cartItemsContainer.innerHTML = `
-                    <div class="text-center py-12 text-slate-400 space-y-3">
-                        <i data-lucide="shopping-bag" class="w-12 h-12 mx-auto text-slate-600"></i>
+                    <div class="text-center py-12 text-zinc-400 space-y-3">
+                        <i data-lucide="shopping-bag" class="w-12 h-12 mx-auto text-zinc-600"></i>
                         <p>Je winkelwagen is nog leeg.</p>
                     </div>
                 `;
@@ -612,18 +612,18 @@
                 const itemPrice = calculateBundlePrice(item.qty);
 
                 const row = document.createElement('div');
-                row.className = 'p-4 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-between gap-4';
+                row.className = 'p-4 rounded-2xl bg-black border border-zinc-800 flex items-center justify-between gap-4';
                 row.innerHTML = `
                     <div class="flex items-center gap-3">
                         <span class="w-8 h-8 rounded-full border border-white/20 shrink-0" style="background-color: ${item.color.hex}"></span>
                         <div>
                             <p class="font-semibold text-white text-sm">SpinKey 3D — ${item.color.name} (${item.color.material})</p>
-                            <p class="text-xs text-slate-400">Afwerking: ${item.ring.name} &bull; ${item.qty}x</p>
+                            <p class="text-xs text-zinc-400">Afwerking: ${item.ring.name} &bull; ${item.qty}x</p>
                         </div>
                     </div>
                     <div class="flex items-center gap-3">
                         <span class="font-bold text-white text-sm">${formatPrice(itemPrice)}</span>
-                        <button type="button" data-index="${index}" class="remove-item-btn text-slate-500 hover:text-rose-400 p-1">
+                        <button type="button" data-index="${index}" class="remove-item-btn text-zinc-500 hover:text-white p-1">
                             <i data-lucide="trash-2" class="w-4 h-4"></i>
                         </button>
                     </div>
@@ -633,7 +633,7 @@
 
             // Bereken subtotaal over alle items in de winkelwagen (ook als kleuren gemixt worden!)
             const subtotal = calculateBundlePrice(totalItems);
-            const shipping = subtotal >= 10 ? 0 : 2.95;
+            const shipping = totalItems >= 5 ? 0 : totalItems * 0.75;
             if (shippingEl) shippingEl.textContent = shipping === 0 ? 'Gratis!' : formatPrice(shipping);
             if (totalEl) totalEl.textContent = formatPrice(subtotal + shipping);
 
@@ -803,7 +803,8 @@
 
             // Interactie: Slepen om te roteren + Klikken om te spinnen
             const triggerSpin = () => {
-                spinVelocity = Math.min(spinVelocity + 0.35, 0.85);
+                // Maximale rotatiesnelheid ingesteld zodat 10.000 RPM haalbaar is
+                spinVelocity = Math.min(spinVelocity + 2.5, 17.454);
             };
 
             document.getElementById('hero-spin-btn').addEventListener('click', triggerSpin);
@@ -889,9 +890,9 @@
                 if (spinVelocity > 0.015) {
                     spinVelocity *= 0.992;
                 }
-                // Bereken geschatte RPM voor leuk visueel effect
-                const approxRpm = Math.round((spinVelocity / (Math.PI * 2)) * 60 * 60);
-                if (rpmDisplay) rpmDisplay.textContent = `${approxRpm} RPM`;
+                // Bereken geschatte RPM (max 10.000 RPM)
+                const approxRpm = Math.min(10000, Math.round((spinVelocity / (Math.PI * 2)) * 60 * 60));
+                if (rpmDisplay) rpmDisplay.textContent = `${approxRpm.toLocaleString('nl-NL')} RPM`;
             }
 
             if (renderer && scene && camera) {
